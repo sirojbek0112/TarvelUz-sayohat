@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-brand-navy: #123B5D;
+  --color-brand-navy-deep: #0D2B45;
+  --color-brand-gold: #C8A45D;
+  --color-brand-gold-soft: #DFC48B;
+  --color-canvas-light: #FFFFFF;
+  --color-surface-light: #F3F5F7;
+  --color-ink-light: #172B3A;
+  --color-canvas-dark: #0B1420;
+  --color-surface-dark: #142235;
+  --color-ink-dark: #F5F7FA;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .dark body {
+    letter-spacing: 0.005em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #C8A45D;
+    outline-offset: 2px;
+  }
+}
+
+/* Leaflet map refinements matching TravelUz palette */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 1;
+}
+
+.dark .leaflet-tile-pane {
+  filter: brightness(0.88) contrast(1.06) saturate(0.85);
+}
+
+.dark .leaflet-popup-content-wrapper,
+.dark .leaflet-popup-tip {
+  background: #142235;
+  color: #F5F7FA;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(11, 20, 32, 0.18);
+  padding: 0;
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

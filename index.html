@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelUz — One platform. Every journey.</title>
+    <meta name="description" content="Discover Uzbekistan destinations, hotels, restaurants, licensed guides, curated Silk Road routes, interactive maps, and an AI travel planner." />
+    <meta property="og:title" content="TravelUz — One platform. Every journey." />
+    <meta property="og:description" content="Discover Uzbekistan destinations, hotels, restaurants, licensed guides, curated Silk Road routes, interactive maps, and an AI travel planner." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('traveluz-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white dark:bg-[#0B1420] text-[#172B3A] dark:text-[#F5F7FA] antialiased selection:bg-[#C8A45D]/30 selection:text-[#123B5D] dark:selection:text-[#F5F7FA]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

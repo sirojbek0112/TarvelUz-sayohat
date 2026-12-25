@@ -1,0 +1,6 @@
+{
+  "name": "TravelUz",
+  "description": "One platform. Every journey. Discover Uzbekistan destinations, hotels, restaurants, guides, curated routes, interactive maps, and an AI travel planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
